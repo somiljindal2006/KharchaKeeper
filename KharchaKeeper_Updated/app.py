@@ -1,5 +1,6 @@
 import os
 import tempfile
+import uuid
 from pathlib import Path
 
 import pandas as pd
@@ -45,6 +46,11 @@ SAMPLE_FILES = {
     "Sample Bank Statement 1": BASE_DIR / "sample_bank_statement.csv",
     "Sample Bank Statement 2": BASE_DIR / "sample_bank_statement_2.csv",
 }
+
+if "session_id" not in st.session_state:
+    st.session_state["session_id"] = uuid.uuid4().hex
+
+SESSION_DB_PATH = Path(tempfile.gettempdir()) / f"kharchakeeper_{st.session_state['session_id']}.db"
 
 st.set_page_config(
     page_title="KharchaKeeper | Personal Finance & Spend Intelligence",
@@ -242,7 +248,7 @@ with st.sidebar:
     if st.button("Load Selected Sample", use_container_width=True):
         if sample_choice in SAMPLE_FILES and SAMPLE_FILES[sample_choice].exists():
             loaded_df = _prepare_transactions(clean_dataframe(SAMPLE_FILES[sample_choice]))
-            save_to_db(loaded_df)
+            save_to_db(loaded_df, db_path=SESSION_DB_PATH)
             st.session_state["df"] = loaded_df
             st.session_state["source_name"] = sample_choice
             st.rerun()
@@ -255,7 +261,7 @@ with st.sidebar:
                 tmp_path = tmp.name
             try:
                 loaded_df = _prepare_transactions(clean_dataframe(tmp_path))
-                save_to_db(loaded_df)
+                save_to_db(loaded_df, db_path=SESSION_DB_PATH)
                 st.session_state["df"] = loaded_df
                 st.session_state["uploaded_sig"] = file_sig
                 st.session_state["source_name"] = uploaded_file.name
@@ -267,10 +273,10 @@ with st.sidebar:
 
     # Restore from SQLite if session state is empty
     if "df" not in st.session_state:
-        db_df = load_from_db()
+        db_df = load_from_db(db_path=SESSION_DB_PATH)
         if not db_df.empty:
             st.session_state["df"] = _prepare_transactions(db_df)
-            st.session_state["source_name"] = "Saved Database (paisa.db)"
+            st.session_state["source_name"] = "Current Session Database"
 
     st.markdown("---")
     anomaly_mode = st.selectbox(
@@ -279,7 +285,7 @@ with st.sidebar:
     )
 
     if st.button("Clear Saved Data", use_container_width=True):
-        clear_db()
+        clear_db(db_path=SESSION_DB_PATH)
         for key in ["df", "uploaded_sig", "source_name"]:
             st.session_state.pop(key, None)
         st.rerun()
@@ -293,7 +299,7 @@ st.markdown(
     f"""
     <div class="hero-banner">
         <p class="hero-title">KharchaKeeper Dashboard</p>
-        <p class="hero-subtitle">Active dataset: <b>{source_label}</b> · Persisted locally in SQLite</p>
+        <p class="hero-subtitle">Active dataset: <b>{source_label}</b> · Private per-session SQLite workspace</p>
     </div>
     """,
     unsafe_allow_html=True,
@@ -456,7 +462,7 @@ elif page == "Transactions":
                 updated = st.session_state["df"].copy()
                 updated.loc[updated["description"] == target_desc, "category"] = new_cat
                 st.session_state["df"] = updated
-                save_to_db(updated)
+                save_to_db(updated, db_path=SESSION_DB_PATH)
                 st.success(f"Updated '{target_desc}' to {new_cat} and saved to SQLite.")
                 st.rerun()
 
@@ -474,7 +480,7 @@ elif page == "Budgets":
     month_totals = category_summary(month_spends)
     spent_map = {row["category"]: float(row["amount"]) for _, row in month_totals.iterrows()}
 
-    saved_budgets = load_budgets()
+    saved_budgets = load_budgets(db_path=SESSION_DB_PATH)
     categories_to_budget = sorted(set(spent_map.keys()) | set(saved_budgets.keys()))
 
     total_budget = sum(saved_budgets.get(c, 5000.0) for c in categories_to_budget)
@@ -542,8 +548,8 @@ elif page == "Budgets":
             )
 
     if st.button("Save All Budgets to Database", type="primary"):
-        save_budgets(updated_budgets)
-        st.success("Budgets saved to SQLite (paisa.db).")
+        save_budgets(updated_budgets, db_path=SESSION_DB_PATH)
+        st.success("Budgets saved for this session.")
 
 # ==================================================================
 # PAGE 4: INSIGHTS & ML
