@@ -1,0 +1,501 @@
+Date,Transaction_Type,Description,Amount,Category,Balance
+2025-01-01,Debit,Streaming Subscription,299.00,Entertainment,67702.53
+2025-01-02,Debit,Online Course,2419.81,Education,41259.31
+2025-01-02,Debit,Health Supplies,1463.39,Health,72863.92
+2025-01-02,Debit,Toiletries,610.00,Personal Care,31501.00
+2025-01-04,Debit,Concert/Event,880.00,Entertainment,40973.29
+2025-01-04,Credit,Monthly Allowance,8340.89,Income,8780.89
+2025-01-05,Debit,Internet Bill,799.00,Bills,72786.32
+2025-01-05,Debit,Internet Bill,799.00,Bills,92383.03
+2025-01-05,Debit,Gaming Purchase,170.00,Entertainment,71002.76
+2025-01-06,Credit,Part-time Stipend,7559.03,Income,56236.44
+2025-01-08,Debit,Bike Fuel,260.00,Transport,45726.36
+2025-01-10,Debit,Mobile Recharge,499.00,Bills,45214.95
+2025-01-11,Credit,Part-time Stipend,3642.02,Income,34047.90
+2025-01-13,Debit,Online Course,2292.06,Education,61733.66
+2025-01-13,Debit,Food Delivery,200.00,Food,17860.00
+2025-01-13,Debit,Printing & Photocopy,310.00,Education,78442.87
+2025-01-14,Debit,Local Restaurant,230.00,Food,12356.52
+2025-01-15,Debit,Personal Care,2937.81,Shopping,87842.27
+2025-01-16,Debit,Online Shopping,420.00,Shopping,14916.52
+2025-01-17,Debit,Cab Ride,50.00,Transport,594.91
+2025-01-17,Debit,Sports Activity,240.00,Entertainment,15336.52
+2025-01-17,Debit,College Cafe,690.00,Food,35142.69
+2025-01-19,Credit,Refund,2537.50,Income,72613.82
+2025-01-20,Debit,Food Delivery,460.00,Food,81811.45
+2025-01-21,Debit,Mess Payment,790.00,Food,78528.19
+2025-01-21,Credit,Refund,2358.86,Income,76732.06
+2025-01-22,Debit,College Cafe,690.00,Food,81691.11
+2025-01-23,Debit,Bike Fuel,270.00,Transport,74327.31
+2025-01-23,Debit,College Cafe,50.00,Food,134.66
+2025-01-24,Debit,Electricity Share,2581.36,Bills,750.00
+2025-01-25,Debit,Bike Fuel,40.00,Transport,16158.78
+2025-01-26,Credit,Monthly Allowance,10351.19,Income,40600.85
+2025-01-26,Debit,Electronics Accessory,3216.03,Shopping,78475.31
+2025-01-27,Debit,Course Materials,690.00,Education,79042.34
+2025-01-28,Debit,Streaming Subscription,490.00,Entertainment,38302.74
+2025-01-29,Debit,Stationery Shop,3214.65,Shopping,3513.34
+2025-01-30,Credit,Part-time Stipend,4881.14,Income,67843.13
+2025-01-30,Debit,Electronics Accessory,2762.97,Shopping,38846.16
+2025-01-30,Debit,Large Project Equipment Purchase,31200.00,Shopping,54187.83
+2025-01-30,Credit,Part-time Stipend,7076.25,Income,81691.34
+2025-01-31,Debit,Clothing Store,1904.06,Shopping,37439.23
+2025-01-31,Debit,College Cafe,90.00,Food,38351.24
+2025-02-01,Debit,Ride Share,210.00,Transport,66473.13
+2025-02-01,Debit,Local Restaurant,80.00,Food,35388.42
+2025-02-02,Debit,Mess Payment,850.00,Food,31065.88
+2025-02-02,Debit,Pharmacy,490.00,Health,53553.65
+2025-02-03,Credit,Part-time Stipend,8121.92,Income,8566.83
+2025-02-04,Debit,Streaming Subscription,270.00,Entertainment,35832.69
+2025-02-04,Credit,Part-time Stipend,6083.47,Income,81026.09
+2025-02-05,Debit,Internet Bill,799.00,Bills,76133.91
+2025-02-05,Debit,Cab Ride,160.00,Transport,3331.36
+2025-02-05,Debit,Internet Bill,799.00,Bills,82047.66
+2025-02-05,Debit,Internet Bill,799.00,Bills,79576.24
+2025-02-05,Debit,Online Shopping,1642.63,Shopping,43913.30
+2025-02-06,Debit,Personal Care,666.61,Shopping,750.00
+2025-02-06,Debit,Cab Ride,590.00,Transport,40383.29
+2025-02-06,Debit,Personal Care,1626.28,Shopping,32936.41
+2025-02-07,Credit,Monthly Allowance,11894.30,Income,93182.03
+2025-02-07,Debit,Stationery Shop,2509.72,Shopping,84703.36
+2025-02-08,Debit,Auto Ride,540.00,Transport,31579.66
+2025-02-08,Debit,Online Course,970.00,Education,71116.32
+2025-02-10,Debit,Mobile Recharge,50.00,Bills,-115.34
+2025-02-10,Debit,Food Delivery,50.00,Food,550.00
+2025-02-10,Debit,Mobile Recharge,499.00,Bills,38632.24
+2025-02-11,Debit,Ride Share,390.00,Transport,75942.06
+2025-02-11,Debit,Personal Care,3106.44,Shopping,67197.44
+2025-02-13,Credit,Scholarship Credit,9445.01,Income,48077.25
+2025-02-14,Debit,Clothing Store,1133.17,Shopping,17159.52
+2025-02-16,Debit,Online Shopping,2231.12,Shopping,16198.78
+2025-02-17,Debit,Tea & Snacks,110.00,Food,45616.36
+2025-02-17,Debit,Mess Payment,230.00,Food,14686.52
+2025-02-17,Debit,Tea & Snacks,140.00,Food,78902.34
+2025-02-17,Debit,Internet Bill,50.00,Bills,484.66
+2025-02-18,Debit,Bus Pass,510.00,Transport,33993.38
+2025-02-19,Debit,Pharmacy,670.00,Health,33323.38
+2025-02-19,Debit,Grocery Store,50.00,Food,384.66
+2025-02-20,Debit,Streaming Subscription,610.00,Entertainment,30249.66
+2025-02-20,Debit,Tea & Snacks,700.00,Food,35468.42
+2025-02-21,Debit,Mess Payment,50.00,Food,450.00
+2025-02-21,Debit,Online Shopping,2118.66,Shopping,87213.08
+2025-02-22,Debit,Clothing Store,50.00,Shopping,534.66
+2025-02-22,Debit,Local Restaurant,320.00,Food,21380.22
+2025-02-22,Debit,Bookstore,2987.76,Shopping,53038.57
+2025-02-23,Debit,Course Materials,300.00,Education,71299.48
+2025-02-24,Debit,Personal Care,850.00,Shopping,43389.51
+2025-02-24,Debit,Course Materials,1648.13,Education,67782.43
+2025-02-25,Debit,Streaming Subscription,730.00,Entertainment,34078.42
+2025-02-25,Debit,Cab Ride,680.00,Transport,82791.45
+2025-02-26,Credit,Scholarship Credit,28260.44,Income,44419.22
+2025-02-27,Debit,Bus Pass,320.00,Transport,18060.00
+2025-02-27,Debit,Food Delivery,790.00,Food,49737.63
+2025-02-27,Debit,College Cafe,700.00,Food,72086.32
+2025-02-27,Debit,Mess Payment,720.00,Food,44494.95
+2025-02-28,Debit,Grocery Store,240.00,Food,55056.44
+2025-03-01,Debit,Electricity Share,2618.23,Bills,85224.04
+2025-03-01,Debit,Ride Share,160.00,Transport,69430.56
+2025-03-03,Debit,Food Delivery,140.00,Food,32845.88
+2025-03-03,Debit,Mobile Recharge,1778.81,Bills,77418.28
+2025-03-05,Debit,Online Shopping,50.00,Shopping,-15.34
+2025-03-06,Debit,Sports Activity,1571.34,Entertainment,50385.11
+2025-03-07,Debit,Hostel Fee,2335.27,Bills,48049.84
+2025-03-07,Debit,Internet Bill,4865.41,Bills,82381.11
+2025-03-08,Debit,Local Restaurant,490.00,Food,70990.86
+2025-03-09,Debit,Bookstore,1882.39,Shopping,83196.66
+2025-03-09,Debit,Movie Ticket,860.00,Entertainment,39921.05
+2025-03-09,Debit,Hostel Fee,2000.21,Bills,82946.73
+2025-03-10,Debit,Mobile Recharge,499.00,Bills,70800.48
+2025-03-12,Credit,Monthly Allowance,10967.46,Income,19798.90
+2025-03-13,Debit,Gaming Purchase,860.00,Entertainment,34848.66
+2025-03-13,Debit,Electricity Share,2009.39,Bills,750.00
+2025-03-13,Debit,Course Materials,1813.40,Education,21700.22
+2025-03-15,Debit,Salon,590.00,Personal Care,3239.39
+2025-03-17,Debit,Clothing Store,920.00,Shopping,69424.82
+2025-03-18,Debit,Exam Fee,380.00,Education,70456.32
+2025-03-20,Debit,Online Shopping,210.00,Shopping,49013.28
+2025-03-20,Debit,Cafe Outing,1763.17,Entertainment,42656.05
+2025-03-21,Debit,Internet Bill,6083.71,Bills,60046.23
+2025-03-21,Debit,Cab Ride,250.00,Transport,1284.66
+2025-03-21,Credit,Monthly Allowance,8839.76,Income,56766.59
+2025-03-21,Debit,Health Supplies,1796.86,Health,63821.99
+2025-03-22,Debit,Laundry,670.00,Personal Care,77600.08
+2025-03-22,Debit,Mobile Recharge,3150.49,Bills,39712.62
+2025-03-22,Debit,Project Materials,1612.37,Education,85387.83
+2025-03-23,Debit,College Cafe,320.00,Food,87140.50
+2025-03-23,Debit,Local Restaurant,370.00,Food,8410.89
+2025-03-23,Debit,Pharmacy,650.00,Health,40869.04
+2025-03-24,Credit,Scholarship Credit,19978.25,Income,68391.53
+2025-03-24,Debit,Hostel Fee,930.00,Bills,67936.22
+2025-03-25,Debit,Printing & Photocopy,1224.52,Education,65979.27
+2025-03-25,Debit,Electronics Accessory,2833.28,Shopping,10767.60
+2025-03-25,Credit,Monthly Allowance,6337.09,Income,6537.09
+2025-03-26,Debit,Auto Ride,400.00,Transport,54244.85
+2025-03-26,Debit,Bus Pass,160.00,Transport,38191.24
+2025-03-27,Debit,Clothing Store,1427.54,Shopping,43678.82
+2025-03-29,Credit,Monthly Allowance,7604.03,Income,14729.88
+2025-04-01,Debit,Streaming Subscription,299.00,Entertainment,65680.27
+2025-04-02,Debit,Ride Share,660.00,Transport,40039.31
+2025-04-02,Debit,Cafe Outing,890.00,Entertainment,60843.66
+2025-04-04,Debit,Metro Recharge,300.00,Transport,33749.66
+2025-04-06,Credit,Monthly Allowance,9735.47,Income,76932.91
+2025-04-08,Debit,Salon,160.00,Personal Care,63661.99
+2025-04-08,Debit,Streaming Subscription,1584.10,Entertainment,30874.32
+2025-04-08,Debit,Course Materials,860.00,Education,34503.38
+2025-04-09,Credit,Part-time Stipend,4085.11,Income,4735.11
+2025-04-09,Debit,Gaming Purchase,1451.39,Entertainment,82526.94
+2025-04-09,Debit,Cab Ride,680.00,Transport,32458.42
+2025-04-12,Debit,Hostel Fee,1040.04,Bills,11146.48
+2025-04-12,Debit,Local Restaurant,600.00,Food,49223.28
+2025-04-13,Debit,Cafe Outing,330.00,Entertainment,71972.15
+2025-04-13,Debit,Electronics Accessory,2920.17,Shopping,34352.77
+2025-04-15,Debit,College Cafe,670.00,Food,74358.13
+2025-04-15,Credit,Refund,2619.66,Income,80828.74
+2025-04-18,Credit,Refund,2663.20,Income,80069.69
+2025-04-18,Debit,Tea & Snacks,510.00,Food,75928.13
+2025-04-18,Debit,Grocery Store,450.00,Food,5488.09
+2025-04-19,Debit,Grocery Store,510.00,Food,8056.83
+2025-04-19,Debit,Clinic Visit,1597.44,Health,5719.39
+2025-04-19,Debit,Bike Fuel,270.00,Transport,44698.82
+2025-04-20,Credit,Part-time Stipend,8059.41,Income,42854.17
+2025-04-20,Credit,Monthly Allowance,6461.42,Income,90504.78
+2025-04-20,Debit,Food Delivery,330.00,Food,44820.40
+2025-04-21,Debit,Auto Ride,590.00,Transport,694.66
+2025-04-22,Debit,Stationery Shop,220.00,Shopping,62961.99
+2025-04-22,Debit,College Cafe,890.00,Food,13796.52
+2025-04-23,Debit,Exam Fee,784.49,Education,750.00
+2025-04-23,Debit,Local Restaurant,60.00,Food,41853.29
+2025-04-23,Credit,Monthly Allowance,9394.39,Income,10926.54
+2025-04-23,Debit,Bike Fuel,640.00,Transport,8831.44
+2025-04-24,Debit,Mobile Recharge,6154.69,Bills,72302.15
+2025-04-25,Debit,Mess Payment,50.00,Food,78752.87
+2025-04-25,Debit,Ride Share,650.00,Transport,23513.62
+2025-04-26,Debit,College Cafe,380.00,Food,31915.88
+2025-04-27,Debit,Project Materials,50.00,Education,650.00
+2025-04-27,Credit,Scholarship Credit,8260.72,Income,78802.87
+2025-04-28,Debit,Gaming Purchase,1336.54,Entertainment,36102.69
+2025-04-28,Debit,Electronics Accessory,2868.43,Shopping,644.91
+2025-04-28,Credit,Monthly Allowance,11369.30,Income,43388.33
+2025-04-30,Debit,Cafe Outing,800.00,Entertainment,12996.52
+2025-04-30,Debit,Toiletries,50.00,Personal Care,500.00
+2025-05-01,Debit,Streaming Subscription,299.00,Entertainment,79887.09
+2025-05-02,Credit,Monthly Allowance,10437.20,Income,67203.79
+2025-05-02,Debit,Laundry,250.00,Personal Care,29232.20
+2025-05-02,Debit,Food Delivery,510.00,Food,45106.36
+2025-05-03,Debit,Bus Pass,360.00,Transport,77559.09
+2025-05-03,Debit,Clothing Store,1636.82,Shopping,41609.13
+2025-05-04,Debit,Stationery Shop,2287.36,Shopping,36558.80
+2025-05-05,Debit,Internet Bill,799.00,Bills,37309.79
+2025-05-06,Debit,Project Materials,1855.74,Education,24163.62
+2025-05-06,Debit,College Cafe,830.00,Food,13600.88
+2025-05-06,Debit,Tea & Snacks,220.00,Food,81827.66
+2025-05-07,Debit,Tea & Snacks,550.00,Food,32295.88
+2025-05-07,Debit,Tea & Snacks,190.00,Food,75003.20
+2025-05-07,Debit,Bike Fuel,200.00,Transport,550.00
+2025-05-08,Debit,Laundry,940.00,Personal Care,33138.42
+2025-05-08,Debit,Streaming Subscription,170.00,Entertainment,32119.66
+2025-05-08,Credit,Monthly Allowance,9146.53,Income,87226.33
+2025-05-08,Credit,Part-time Stipend,7318.14,Income,66611.80
+2025-05-09,Debit,Bus Pass,670.00,Transport,79732.34
+2025-05-09,Debit,Bus Pass,700.00,Transport,49197.41
+2025-05-14,Credit,Monthly Allowance,5127.02,Income,78209.08
+2025-05-14,Debit,Course Materials,1276.94,Education,83947.10
+2025-05-15,Debit,Bike Fuel,280.00,Transport,7069.55
+2025-05-15,Debit,Personal Care,1924.64,Shopping,68866.22
+2025-05-15,Debit,Cab Ride,30.00,Transport,41229.31
+2025-05-16,Debit,Tea & Snacks,330.00,Food,45465.44
+2025-05-16,Debit,Exam Fee,1465.20,Education,85079.05
+2025-05-16,Debit,Food Delivery,480.00,Food,2759.39
+2025-05-16,Debit,Online Shopping,2378.05,Shopping,51866.80
+2025-05-16,Credit,Monthly Allowance,7657.85,Income,85216.94
+2025-05-16,Debit,Clinic Visit,1209.92,Health,69590.56
+2025-05-16,Debit,College Cafe,50.00,Food,184.66
+2025-05-16,Debit,Hostel Fee,3446.27,Bills,68357.15
+2025-05-17,Debit,Tea & Snacks,600.00,Food,52168.35
+2025-05-17,Debit,Gaming Purchase,240.00,Entertainment,4838.09
+2025-05-17,Credit,Scholarship Credit,20848.70,Income,87460.50
+2025-05-18,Debit,Bus Pass,50.00,Transport,444.91
+2025-05-19,Debit,Personal Care,3232.05,Shopping,6355.55
+2025-05-20,Credit,Part-time Stipend,7621.74,Income,67667.97
+2025-05-21,Credit,Monthly Allowance,8159.36,Income,26019.36
+2025-05-22,Debit,Bookstore,3355.03,Shopping,74597.31
+2025-05-23,Credit,Monthly Allowance,7998.87,Income,87575.11
+2025-05-23,Debit,Auto Ride,50.00,Transport,440.00
+2025-05-23,Debit,Cab Ride,700.00,Transport,33049.66
+2025-05-23,Credit,Monthly Allowance,6422.56,Income,35654.76
+2025-05-23,Debit,Streaming Subscription,930.00,Entertainment,1534.66
+2025-05-23,Debit,Project Materials,1910.99,Education,80375.24
+2025-05-23,Debit,College Cafe,50.00,Food,350.00
+2025-05-25,Debit,Gaming Purchase,1590.46,Entertainment,66077.51
+2025-05-26,Debit,College Cafe,490.00,Food,78270.08
+2025-05-27,Debit,Hostel Fee,2335.93,Bills,54245.40
+2025-05-29,Debit,Mess Payment,50.00,Food,600.00
+2025-05-31,Debit,Bus Pass,580.00,Transport,49157.63
+2025-05-31,Debit,Bike Fuel,50.00,Transport,-215.34
+2025-06-01,Debit,Ride Share,480.00,Transport,63181.99
+2025-06-02,Debit,Auto Ride,50.00,Transport,51750.53
+2025-06-03,Debit,Food Delivery,290.00,Food,81867.73
+2025-06-03,Debit,Printing & Photocopy,320.00,Education,72219.48
+2025-06-04,Debit,Bookstore,3301.05,Shopping,72501.76
+2025-06-06,Debit,Health Supplies,930.00,Health,70542.15
+2025-06-07,Debit,Campus Canteen,450.00,Food,43245.95
+2025-06-07,Debit,Mess Payment,240.00,Food,81451.11
+2025-06-09,Debit,Tea & Snacks,700.00,Food,33652.77
+2025-06-10,Credit,Monthly Allowance,8141.96,Income,74615.09
+2025-06-10,Debit,Printing & Photocopy,1919.65,Education,77919.09
+2025-06-11,Debit,Metro Recharge,160.00,Transport,7316.83
+2025-06-11,Debit,Online Shopping,920.00,Shopping,73082.06
+2025-06-11,Debit,Electricity Share,50.00,Bills,544.91
+2025-06-11,Debit,Course Materials,370.00,Education,81287.73
+2025-06-15,Debit,Premium Event Ticket,18750.00,Shopping,48732.53
+2025-06-16,Debit,Campus Canteen,700.00,Food,6727.99
+2025-06-18,Debit,Lab Supplies,1725.90,Education,82286.23
+2025-06-19,Debit,Online Course,2325.74,Education,90780.08
+2025-06-19,Debit,Grocery Store,580.00,Food,34562.69
+2025-06-20,Debit,Mess Payment,480.00,Food,60363.66
+2025-06-20,Debit,Sports Activity,1383.06,Entertainment,71480.86
+2025-06-22,Debit,Toiletries,110.00,Personal Care,584.66
+2025-06-23,Debit,Gaming Purchase,660.00,Entertainment,30405.88
+2025-06-23,Debit,Bike Fuel,180.00,Transport,34808.42
+2025-06-24,Debit,Clinic Visit,1370.72,Health,50527.63
+2025-06-24,Debit,Hostel Fee,3590.79,Bills,2464.66
+2025-06-25,Debit,Health Supplies,900.00,Health,75028.13
+2025-06-26,Debit,Ride Share,50.00,Transport,284.66
+2025-06-28,Debit,Cafe Outing,350.00,Entertainment,82846.66
+2025-06-29,Debit,Concert/Event,1761.46,Entertainment,85813.65
+2025-06-29,Debit,Bike Fuel,450.00,Transport,71472.15
+2025-07-01,Debit,Streaming Subscription,299.00,Entertainment,5938.09
+2025-07-01,Debit,Online Course,2291.12,Education,50747.45
+2025-07-01,Debit,Streaming Subscription,299.00,Entertainment,31206.53
+2025-07-03,Debit,Stationery Shop,1121.70,Shopping,77406.49
+2025-07-03,Debit,Ride Share,50.00,Transport,334.66
+2025-07-05,Debit,Internet Bill,799.00,Bills,43695.95
+2025-07-05,Debit,Clinic Visit,50.00,Health,700.00
+2025-07-05,Credit,Monthly Allowance,8721.44,Income,9471.44
+2025-07-06,Debit,Personal Care,2132.92,Shopping,79318.19
+2025-07-06,Debit,Food Delivery,50.00,Food,200.00
+2025-07-09,Debit,Laundry,830.00,Personal Care,71783.82
+2025-07-09,Debit,Online Course,300.00,Education,6237.09
+2025-07-09,Debit,Stationery Shop,3067.58,Shopping,78760.08
+2025-07-11,Debit,Mess Payment,660.00,Food,38872.33
+2025-07-11,Debit,Auto Ride,600.00,Transport,48413.28
+2025-07-13,Debit,Pharmacy,50.00,Health,-65.34
+2025-07-14,Debit,Mobile Recharge,580.00,Bills,9587.60
+2025-07-14,Debit,Mess Payment,50.00,Food,434.66
+2025-07-14,Debit,Tea & Snacks,50.00,Food,400.00
+2025-07-14,Debit,Electricity Share,6080.24,Bills,32111.00
+2025-07-15,Debit,Rent Contribution,1195.25,Bills,52328.40
+2025-07-15,Debit,Auto Ride,520.00,Transport,82271.45
+2025-07-17,Debit,Ride Share,30.00,Transport,53523.65
+2025-07-19,Credit,Scholarship Credit,14294.44,Income,45795.44
+2025-07-22,Debit,Grocery Store,830.00,Food,4279.39
+2025-07-22,Debit,Clothing Store,270.00,Shopping,84946.94
+2025-07-24,Debit,Internet Bill,1117.22,Bills,750.00
+2025-07-24,Debit,Auto Ride,610.00,Transport,33042.77
+2025-07-24,Credit,Monthly Allowance,11404.68,Income,94355.82
+2025-07-24,Credit,Refund,1485.19,Income,84012.13
+2025-07-25,Debit,Hostel Fee,6379.16,Bills,38441.24
+2025-07-25,Debit,Online Course,50.00,Education,494.91
+2025-07-26,Debit,Pharmacy,690.00,Health,79197.09
+2025-07-26,Debit,Toiletries,400.00,Personal Care,34988.42
+2025-07-28,Debit,Lab Supplies,670.00,Education,43008.82
+2025-07-28,Debit,Metro Recharge,650.00,Transport,48676.83
+2025-07-28,Debit,Sports Activity,1116.41,Entertainment,35363.38
+2025-07-30,Debit,Tea & Snacks,440.00,Food,59923.66
+2025-07-30,Debit,Tea & Snacks,400.00,Food,39462.74
+2025-07-31,Debit,Cafe Outing,1654.55,Entertainment,64025.72
+2025-08-03,Debit,College Cafe,730.00,Food,75212.06
+2025-08-03,Debit,Hostel Fee,1832.91,Bills,1534.49
+2025-08-05,Debit,Internet Bill,799.00,Bills,6055.45
+2025-08-05,Debit,Internet Bill,799.00,Bills,47515.53
+2025-08-05,Debit,Internet Bill,799.00,Bills,44968.82
+2025-08-05,Credit,Part-time Stipend,8656.21,Income,39862.74
+2025-08-05,Debit,Auto Ride,370.00,Transport,15576.52
+2025-08-05,Debit,Sports Activity,300.00,Entertainment,77952.34
+2025-08-05,Debit,Internet Bill,799.00,Bills,53446.40
+2025-08-05,Debit,Internet Bill,799.00,Bills,34049.66
+2025-08-07,Debit,Metro Recharge,530.00,Transport,74225.32
+2025-08-08,Debit,Movie Ticket,640.00,Entertainment,2627.22
+2025-08-09,Credit,Scholarship Credit,17821.70,Income,87246.52
+2025-08-09,Debit,Printing & Photocopy,1507.85,Education,31505.53
+2025-08-11,Debit,Hostel Fee,6294.52,Bills,42863.11
+2025-08-13,Debit,Food Delivery,330.00,Food,77270.08
+2025-08-13,Debit,Clothing Store,3103.36,Shopping,35768.97
+2025-08-15,Debit,Clothing Store,160.00,Shopping,31419.66
+2025-08-15,Debit,Clothing Store,3156.22,Shopping,64780.00
+2025-08-18,Debit,Ride Share,210.00,Transport,540.00
+2025-08-18,Debit,Exam Fee,2135.36,Education,35708.66
+2025-08-20,Debit,Online Course,1537.34,Education,32985.88
+2025-08-21,Debit,Personal Care,50.00,Shopping,300.00
+2025-08-21,Credit,Part-time Stipend,3966.50,Income,43679.12
+2025-08-21,Credit,Monthly Allowance,11115.89,Income,56581.33
+2025-08-23,Debit,College Cafe,650.00,Food,91733.03
+2025-08-23,Debit,Bike Fuel,210.00,Transport,81657.73
+2025-08-23,Debit,Tea & Snacks,280.00,Food,3829.39
+2025-08-24,Debit,College Cafe,50.00,Food,71922.15
+2025-08-24,Debit,Bike Fuel,50.00,Transport,84.66
+2025-08-25,Debit,College Cafe,600.00,Food,10167.60
+2025-08-25,Debit,Campus Canteen,760.00,Food,32289.66
+2025-08-28,Debit,Auto Ride,670.00,Transport,38792.74
+2025-08-28,Debit,Online Course,2120.99,Education,49987.41
+2025-08-29,Debit,Electronics Accessory,3354.61,Shopping,78456.84
+2025-08-31,Debit,Mess Payment,830.00,Food,36479.79
+2025-08-31,Debit,Ride Share,80.00,Transport,38108.79
+2025-09-01,Debit,College Cafe,630.00,Food,47189.84
+2025-09-02,Debit,Course Materials,2035.76,Education,76339.55
+2025-09-04,Debit,Personal Care,2599.64,Shopping,45150.40
+2025-09-06,Debit,Personal Care,2521.32,Shopping,45555.93
+2025-09-06,Debit,Mess Payment,760.00,Food,34794.76
+2025-09-06,Credit,Part-time Stipend,4741.22,Income,47750.04
+2025-09-07,Debit,Lab Supplies,1145.47,Education,65618.85
+2025-09-08,Debit,Auto Ride,20.00,Transport,80402.34
+2025-09-08,Debit,Online Shopping,3018.58,Shopping,45713.95
+2025-09-10,Debit,Mobile Recharge,499.00,Bills,18429.90
+2025-09-13,Debit,Food Delivery,50.00,Food,5109.39
+2025-09-14,Debit,Ride Share,530.00,Transport,40699.31
+2025-09-15,Debit,Toiletries,470.00,Personal Care,75869.55
+2025-09-16,Debit,Tea & Snacks,370.00,Food,12626.52
+2025-09-16,Credit,Scholarship Credit,12065.19,Income,80422.34
+2025-09-17,Debit,Mobile Recharge,3960.53,Bills,86544.25
+2025-09-17,Debit,Stationery Shop,1642.39,Shopping,50633.28
+2025-09-17,Credit,Monthly Allowance,4200.20,Income,44239.51
+2025-09-18,Debit,Exam Fee,1214.98,Education,82951.14
+2025-09-18,Credit,Scholarship Credit,16116.05,Income,70303.88
+2025-09-18,Debit,Grocery Store,870.00,Food,18928.90
+2025-09-21,Debit,Electronics Accessory,3454.21,Shopping,29482.20
+2025-09-22,Debit,Movie Ticket,1245.75,Entertainment,34523.22
+2025-09-25,Debit,Cab Ride,110.00,Transport,74002.06
+2025-09-28,Debit,Cab Ride,580.00,Transport,71172.76
+2025-09-28,Debit,Hostel Fee,5668.98,Bills,46197.82
+2025-09-28,Debit,Cab Ride,90.00,Transport,49897.41
+2025-09-29,Debit,Laundry,180.00,Personal Care,68001.53
+2025-09-29,Credit,Monthly Allowance,11130.65,Income,87000.20
+2025-09-30,Credit,Part-time Stipend,8043.15,Income,51956.45
+2025-10-01,Debit,Streaming Subscription,299.00,Entertainment,14430.88
+2025-10-02,Debit,College Cafe,540.00,Food,93105.82
+2025-10-02,Debit,Grocery Store,50.00,Food,34.66
+2025-10-02,Debit,Project Materials,1718.09,Education,52768.35
+2025-10-02,Credit,Monthly Allowance,6969.70,Income,37844.02
+2025-10-03,Debit,Gaming Purchase,660.00,Entertainment,84043.36
+2025-10-03,Debit,Printing & Photocopy,1144.04,Education,7349.55
+2025-10-04,Debit,Stationery Shop,2073.12,Shopping,40781.05
+2025-10-04,Credit,Monthly Allowance,5935.51,Income,45986.36
+2025-10-04,Debit,Stationery Shop,2973.53,Shopping,41725.29
+2025-10-04,Debit,Cab Ride,210.00,Transport,68181.53
+2025-10-05,Debit,Cab Ride,540.00,Transport,66683.13
+2025-10-06,Debit,Sports Activity,1257.27,Entertainment,76012.81
+2025-10-07,Debit,Printing & Photocopy,1558.01,Education,18292.69
+2025-10-07,Debit,Bike Fuel,320.00,Transport,3367.40
+2025-10-07,Debit,Food Delivery,380.00,Food,70076.32
+2025-10-09,Debit,Tea & Snacks,560.00,Food,30859.66
+2025-10-09,Credit,Monthly Allowance,7455.01,Income,54644.85
+2025-10-10,Debit,College Cafe,480.00,Food,64300.00
+2025-10-10,Debit,Mobile Recharge,50.00,Bills,-165.34
+2025-10-10,Debit,Mobile Recharge,499.00,Bills,70344.82
+2025-10-11,Debit,Grocery Store,500.00,Food,72539.48
+2025-10-11,Debit,Toiletries,520.00,Personal Care,48677.41
+2025-10-11,Debit,Movie Ticket,1652.49,Entertainment,66129.94
+2025-10-11,Debit,Cab Ride,610.00,Transport,32019.03
+2025-10-12,Debit,Mess Payment,320.00,Food,52021.41
+2025-10-13,Debit,Electricity Share,4003.40,Bills,1532.15
+2025-10-14,Debit,Bookstore,1420.62,Shopping,49326.83
+2025-10-15,Debit,Mess Payment,640.00,Food,73585.32
+2025-10-15,Credit,Part-time Stipend,7943.59,Income,8493.59
+2025-10-15,Debit,Online Course,170.00,Education,12186.52
+2025-10-16,Debit,Bike Fuel,240.00,Transport,89331.74
+2025-10-17,Debit,Tea & Snacks,310.00,Food,74112.06
+2025-10-18,Debit,Mess Payment,580.00,Food,7476.83
+2025-10-18,Credit,Refund,2572.44,Income,39131.24
+2025-10-19,Debit,Bookstore,2225.08,Shopping,75193.20
+2025-10-20,Debit,Lab Supplies,1532.26,Education,38388.79
+2025-10-23,Debit,Laundry,200.00,Personal Care,38188.79
+2025-10-23,Debit,College Cafe,50.00,Food,650.00
+2025-10-24,Debit,Tea & Snacks,580.00,Food,74423.20
+2025-10-24,Debit,Personal Care,620.00,Shopping,67223.13
+2025-10-26,Debit,Cab Ride,160.00,Transport,74422.06
+2025-10-26,Debit,Clinic Visit,760.00,Health,1867.22
+2025-10-26,Debit,Bookstore,940.00,Shopping,70843.82
+2025-10-27,Debit,Internet Bill,3802.33,Bills,3267.22
+2025-10-27,Debit,Grocery Store,100.00,Food,78375.31
+2025-10-29,Debit,Food Delivery,50.00,Food,490.00
+2025-10-29,Debit,Personal Care,1475.04,Shopping,41913.29
+2025-10-29,Debit,Exam Fee,1418.87,Education,32629.03
+2025-10-30,Debit,Concert/Event,1213.00,Entertainment,15946.52
+2025-11-01,Debit,Bike Fuel,50.00,Transport,74373.20
+2025-11-01,Debit,Online Course,1191.29,Education,74942.62
+2025-11-02,Debit,Bike Fuel,220.00,Transport,52108.40
+2025-11-02,Credit,Part-time Stipend,6528.12,Income,54043.65
+2025-11-03,Debit,Streaming Subscription,220.00,Entertainment,67482.53
+2025-11-05,Debit,Tea & Snacks,40.00,Food,12586.52
+2025-11-06,Debit,Campus Canteen,50.00,Food,234.66
+2025-11-06,Credit,Scholarship Credit,10360.62,Income,76438.13
+2025-11-07,Debit,Toiletries,430.00,Personal Care,45767.82
+2025-11-08,Credit,Part-time Stipend,6565.85,Income,7315.85
+2025-11-08,Debit,Concert/Event,810.00,Entertainment,49823.28
+2025-11-10,Debit,Sports Activity,450.00,Entertainment,72051.76
+2025-11-13,Debit,Large Project Equipment Purchase,6956.27,Education,750.00
+2025-11-14,Debit,Tea & Snacks,750.00,Food,47926.83
+2025-11-14,Debit,Food Delivery,400.00,Food,76332.06
+2025-11-15,Debit,Bookstore,2161.29,Shopping,89571.74
+2025-11-17,Credit,Part-time Stipend,8411.02,Income,51800.53
+2025-11-18,Credit,Monthly Allowance,7921.61,Income,7706.27
+2025-11-18,Debit,Course Materials,1137.01,Education,41519.04
+2025-11-20,Debit,Streaming Subscription,670.00,Entertainment,39343.29
+2025-11-21,Debit,Bookstore,700.00,Shopping,71803.42
+2025-11-21,Debit,Bike Fuel,650.00,Transport,78252.34
+2025-11-22,Debit,Electricity Share,50.00,Bills,250.00
+2025-11-22,Debit,College Cafe,190.00,Food,7125.85
+2025-11-23,Debit,Pharmacy,200.00,Health,70790.86
+2025-11-24,Debit,Bus Pass,500.00,Transport,5855.55
+2025-11-24,Credit,Refund,525.14,Income,52275.67
+2025-11-24,Debit,Laundry,120.00,Personal Care,18380.00
+2025-11-25,Debit,Mobile Recharge,1647.53,Bills,84166.12
+2025-11-25,Debit,Bike Fuel,270.00,Transport,51898.35
+2025-11-26,Debit,Grocery Store,170.00,Food,4109.39
+2025-11-27,Debit,Streaming Subscription,1115.32,Entertainment,36168.42
+2025-11-27,Debit,Metro Recharge,290.00,Transport,82157.73
+2025-11-28,Debit,Food Delivery,890.00,Food,1416.61
+2025-11-29,Credit,Monthly Allowance,7009.56,Income,39532.33
+2025-11-29,Debit,Personal Care,2124.54,Shopping,9021.94
+2025-11-30,Debit,Local Restaurant,550.00,Food,40050.85
+2025-12-01,Debit,Streaming Subscription,299.00,Entertainment,71752.76
+2025-12-01,Debit,Streaming Subscription,299.00,Entertainment,37283.74
+2025-12-02,Debit,Tea & Snacks,560.00,Food,5159.39
+2025-12-03,Debit,Campus Canteen,630.00,Food,74582.06
+2025-12-04,Debit,Mess Payment,310.00,Food,33013.38
+2025-12-04,Debit,Metro Recharge,230.00,Transport,47819.84
+2025-12-04,Credit,Monthly Allowance,5535.46,Income,83978.33
+2025-12-05,Debit,Internet Bill,50.00,Bills,700.00
+2025-12-05,Credit,Scholarship Credit,14742.91,Income,66764.32
+2025-12-06,Debit,Campus Canteen,620.00,Food,71599.48
+2025-12-08,Debit,Premium Event Ticket,31200.00,Shopping,56026.33
+2025-12-08,Credit,Refund,2036.72,Income,73039.48
+2025-12-09,Debit,Salon,990.00,Personal Care,79838.74
+2025-12-09,Debit,Clinic Visit,630.00,Health,59293.66
+2025-12-09,Debit,Food Delivery,100.00,Food,35554.76
+2025-12-10,Debit,Auto Ride,520.00,Transport,32522.77
+2025-12-10,Debit,Mobile Recharge,499.00,Bills,82447.73
+2025-12-10,Debit,Metro Recharge,410.00,Transport,5078.09
+2025-12-11,Debit,Grocery Store,720.00,Food,37582.74
+2025-12-12,Debit,Streaming Subscription,840.00,Entertainment,80186.09
+2025-12-13,Debit,Bookstore,1529.52,Shopping,19850.70
+2025-12-14,Debit,Clothing Store,710.00,Shopping,93645.82
+2025-12-15,Credit,Monthly Allowance,7445.49,Income,48314.53
+2025-12-15,Debit,Health Supplies,940.00,Health,55296.44
+2025-12-16,Debit,Stationery Shop,1989.89,Shopping,78079.80
+2025-12-16,Debit,College Cafe,570.00,Food,54486.44
+2025-12-16,Debit,Food Delivery,370.00,Food,2306.61
+2025-12-17,Debit,Clothing Store,3498.55,Shopping,7427.99
+2025-12-18,Debit,Course Materials,1854.71,Education,72503.42
+2025-12-19,Debit,Cab Ride,320.00,Transport,5535.55
+2025-12-20,Debit,Cab Ride,280.00,Transport,70836.32
+2025-12-20,Debit,Rent Contribution,4452.35,Bills,37272.94
+2025-12-23,Debit,Course Materials,1104.99,Education,52341.41
+2025-12-24,Debit,Pharmacy,1556.44,Health,6854.45
+2025-12-26,Debit,Stationery Shop,2161.48,Shopping,2676.61
+2025-12-26,Debit,Hostel Fee,3669.05,Bills,83471.45
+2025-12-26,Debit,Rent Contribution,5334.54,Bills,3687.40
+2025-12-27,Debit,Stationery Shop,1243.75,Shopping,3491.36
+2025-12-27,Debit,Local Restaurant,210.00,Food,75802.81
+2025-12-28,Credit,Monthly Allowance,10455.32,Income,74755.32
+2025-12-29,Debit,Personal Care,370.00,Shopping,40013.29
